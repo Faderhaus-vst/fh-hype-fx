@@ -1,0 +1,9 @@
+build/
+build-test/
+.vs/
+*.user
+*.log
+snapshots/
+FHHypeFX.vst3.zip
+build-*.log
+shots/
